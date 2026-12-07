@@ -6,6 +6,7 @@ Arabic vocabulary decks and exercises, organized by unit and lesson. Each page i
 |---|---|---|
 | Unit 8 | New Vocab | [`unit-08/new-vocab/`](unit-08/new-vocab/) |
 | Lesson 1 | Exercise 8 (ما السؤال؟) | [`lesson-01/exercise-08/`](lesson-01/exercise-08/) |
+| Lesson 2 | Vocabulary | [`lesson-02/vocabulary/`](lesson-02/vocabulary/) |
 
 ## Adding a page
 
